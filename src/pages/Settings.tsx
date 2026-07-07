@@ -13,7 +13,7 @@ import { OUT_CATEGORIES, IN_CATEGORIES } from '../lib/constants'
 
 export function Settings() {
   const navigate = useNavigate()
-  const { signOut, user } = useAuth()
+  const { user } = useAuth()
   const { profile, updateProfile } = useProfile()
   const { budgets, upsertBudget, deleteBudget } = useBudgets()
   const { assets, addAsset, updateAsset } = useAssets()
@@ -324,14 +324,6 @@ export function Settings() {
             </div>
           )}
         </Section>
-
-        {/* Sign Out */}
-        <button
-          onClick={async () => { await signOut(); navigate('/login') }}
-          className="w-full py-4 text-red-500 font-medium text-sm mt-4"
-        >
-          Sign Out
-        </button>
       </div>
     </div>
   )

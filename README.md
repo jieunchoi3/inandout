@@ -24,7 +24,7 @@ npm install
 
 1. Create a project at [supabase.com](https://supabase.com)
 2. Run the SQL in `supabase/schema.sql` in the Supabase SQL Editor
-3. Enable Email auth in Authentication → Providers
+3. Enable Email auth in Authentication → Providers (used for silent auto-login only)
 
 ### 3. Configure environment
 
@@ -34,7 +34,11 @@ Copy `.env.example` to `.env` and fill in your keys:
 VITE_SUPABASE_URL=your_supabase_url
 VITE_SUPABASE_ANON_KEY=your_anon_key
 VITE_GEMINI_API_KEY=your_gemini_api_key
+VITE_USER_EMAIL=personal@inandout.local
+VITE_USER_PASSWORD=inandout-personal
 ```
+
+The app auto-signs in with the single user credentials on launch — no login screen.
 
 ### 4. Run
 
